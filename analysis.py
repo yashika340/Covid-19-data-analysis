@@ -2,7 +2,6 @@
 ============================================================
 COVID-19 DATA ANALYSIS PROJECT
 ============================================================
-Author : (Your Name)
 Purpose: End-to-end analysis of COVID-19 case data covering
          data cleaning, exploratory data analysis (EDA),
          trend analysis, and visualization.
